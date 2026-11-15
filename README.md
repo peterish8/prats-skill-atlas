@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/peterish8/prats-skill-atlas"><img src="https://img.shields.io/badge/558_unique_skills-36d9ff?style=flat-square&labelColor=0b1017" alt="558 unique skills"></a>
+  <a href="https://github.com/peterish8/prats-skill-atlas"><img src="https://img.shields.io/badge/615_unique_skills-36d9ff?style=flat-square&labelColor=0b1017" alt="615 unique skills"></a>
   <a href="https://github.com/peterish8/prats-skill-atlas/tree/main/.claude"><img src="https://img.shields.io/badge/Claude-ready-f4b860?style=flat-square&labelColor=0b1017" alt="Claude ready"></a>
   <a href="https://github.com/peterish8/prats-skill-atlas/tree/main/.codex"><img src="https://img.shields.io/badge/Codex-ready-36d9ff?style=flat-square&labelColor=0b1017" alt="Codex ready"></a>
   <a href="https://github.com/peterish8/prats-skill-atlas/tree/main/.grok"><img src="https://img.shields.io/badge/Grok-ready-c084fc?style=flat-square&labelColor=0b1017" alt="Grok ready"></a>
@@ -23,6 +23,8 @@
 </p>
 
 ## The idea
+
+Browse the collection at **[prats-skills-atlas.vercel.app](https://prats-skills-atlas.vercel.app)**: searchable skill cards, category/subfolder navigation, an A–Z glossary, runtime versions, complete guides, and supporting package documents. The Next.js website source and deployment instructions live in [`website/`](website/README.md).
 
 Skill collections grow like galaxies: useful stars arrive from different systems, then become hard to find. **Prats Skill Atlas** gives that collection a clear map.
 
@@ -40,12 +42,12 @@ The default is selective setup. Your friend does not need to explain this workfl
 
 | Runtime tree | Packages | Purpose |
 | --- | ---: | --- |
-| [`.claude/skills`](.claude/skills) | 558 | Claude-compatible skill packages |
-| [`.codex/skills`](.codex/skills) | 558 | Codex-compatible skill packages |
+| [`.claude/skills`](.claude/skills) | 615 | Claude-compatible skill packages |
+| [`.codex/skills`](.codex/skills) | 615 | Codex-compatible skill packages |
 | [`.grok/skills`](.grok/skills) | 6 | Grok-compatible skill packages |
 | [`.antigravity/skills`](.antigravity/skills) | 6 | Antigravity-compatible source packages; installer targets `~/.gemini/config/skills` |
-| [`.agents/skills`](.agents/skills) | 465 | Shared agent skill packages |
-| **Unique skill names** | **558** | Deduplicated collection across all trees |
+| [`.agents/skills`](.agents/skills) | 606 | Shared agent skill packages |
+| **Unique skill names** | **615** | Deduplicated collection across all trees |
 
 Every package keeps its own `SKILL.md`, references, scripts, and practical assets where they are safe to redistribute. Categories and subcategories make the collection easy to scan:
 

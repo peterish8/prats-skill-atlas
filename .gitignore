@@ -27,3 +27,16 @@ __pycache__/
 
 # Per-user onboarding selections are local state, not atlas source.
 .prats/
+
+# Website content is generated from the checked-in skill packages.
+.vercel/
+website/public/data/
+website/src/generated/
+website/test-results/
+website/playwright-report/
+website/.next/
+website/out/
+website/tsconfig.tsbuildinfo
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

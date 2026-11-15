@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storage Cleanup"
+  short_description: "Find overlooked Windows storage and clean disposable files"
+  default_prompt: "Use $charles-storage-cleanup to thoroughly inspect Windows disk usage, review unused apps and overlooked caches, and complete authorized cleanup while protecting active work."

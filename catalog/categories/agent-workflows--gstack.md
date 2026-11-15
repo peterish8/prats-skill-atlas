@@ -11,7 +11,7 @@ Skills in this category: 56
 | `gstack-browse` | Agents, Claude, Codex | Fast headless browser for QA testing and site dogfooding. (gstack) |
 | `gstack-canary` | Agents, Claude, Codex | Post-deploy canary monitoring. (gstack) |
 | `gstack-careful` | Agents, Claude, Codex | Safety guardrails for destructive commands. (gstack) |
-| `gstack-claude` | Claude, Codex | \\| |
+| `gstack-claude` | Agents, Claude, Codex | \\| |
 | `gstack-codex` | Agents, Claude, Codex | OpenAI Codex CLI wrapper — three modes. (gstack) |
 | `gstack-connect-chrome` | Agents, Claude, Codex | Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in. |
 | `gstack-context-restore` | Agents, Claude, Codex | Restore working context saved earlier by /context-save. (gstack) |

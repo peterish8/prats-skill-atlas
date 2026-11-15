@@ -4,7 +4,7 @@ Skills in this category: 9
 
 | Skill | Available in | Description |
 | --- | --- | --- |
-| `architect` | Claude, Codex | Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape. |
+| `architect` | Agents, Claude, Codex | Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape. |
 | `architect-reviewer` | Agents, Claude, Codex | Use this agent when you need to evaluate system design decisions, architectural patterns, and technology choices at the macro level. |
 | `brand-architect` | Agents, Claude, Codex | Use this skill when users need to develop brand strategy, choose a company name, define brand positioning, create brand voice, or build brand identity from day one. Activates for "what should I name it," "brand strategy," "positioning," or identity questions. |
 | `codebase-design` | Agents, Claude, Codex | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary. |

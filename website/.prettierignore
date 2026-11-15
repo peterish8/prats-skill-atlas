@@ -1,0 +1,7 @@
+src/generated/
+public/data/
+dist/
+.vercel/
+.next/
+out/
+next-env.d.ts

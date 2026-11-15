@@ -4,25 +4,25 @@ Skills in this category: 88
 
 | Skill | Available in | Description |
 | --- | --- | --- |
-| `gsd-add-backlog` | Claude, Codex | Add an idea to the backlog parking lot (999.x numbering) |
-| `gsd-add-phase` | Claude, Codex | Add phase to end of current milestone in roadmap |
+| `gsd-add-backlog` | Agents, Claude, Codex | Add an idea to the backlog parking lot (999.x numbering) |
+| `gsd-add-phase` | Agents, Claude, Codex | Add phase to end of current milestone in roadmap |
 | `gsd-add-tests` | Agents, Claude, Codex | Generate tests for a completed phase based on UAT criteria and implementation |
-| `gsd-add-todo` | Claude, Codex | Capture idea or task as todo from current conversation context |
+| `gsd-add-todo` | Agents, Claude, Codex | Capture idea or task as todo from current conversation context |
 | `gsd-ai-integration-phase` | Agents, Claude, Codex | Generate an AI-SPEC.md design contract for phases that involve building AI systems. |
-| `gsd-analyze-dependencies` | Claude, Codex | Analyze phase dependencies and suggest Depends on entries for ROADMAP.md |
+| `gsd-analyze-dependencies` | Agents, Claude, Codex | Analyze phase dependencies and suggest Depends on entries for ROADMAP.md |
 | `gsd-audit-fix` | Agents, Claude, Codex | Autonomous audit-to-fix pipeline — find issues, classify, fix, test, commit |
 | `gsd-audit-milestone` | Agents, Claude, Codex | Audit milestone completion against original intent before archiving |
 | `gsd-audit-uat` | Agents, Claude, Codex | Cross-phase audit of all outstanding UAT and verification items |
 | `gsd-autonomous` | Agents, Claude, Codex | Run all remaining phases autonomously — discuss→plan→execute per phase |
 | `gsd-capture` | Agents, Claude, Codex | Capture ideas, tasks, notes, and seeds to their destination |
-| `gsd-check-todos` | Claude, Codex | List pending todos and select one to work on |
+| `gsd-check-todos` | Agents, Claude, Codex | List pending todos and select one to work on |
 | `gsd-cleanup` | Agents, Claude, Codex | Archive accumulated phase directories from completed milestones |
 | `gsd-code-review` | Agents, Claude, Codex | Review source files changed during a phase for bugs, security issues, and code quality problems |
 | `gsd-complete-milestone` | Agents, Claude, Codex | Archive completed milestone and prepare for next version |
 | `gsd-config` | Agents, Claude, Codex | Configure GSD settings — workflow toggles, advanced knobs, integrations, and model profile |
 | `gsd-debug` | Agents, Claude, Codex | Systematic debugging with persistent state across context resets |
 | `gsd-discuss-phase` | Agents, Claude, Codex | Gather phase context through adaptive questioning before planning. |
-| `gsd-do` | Claude, Codex | Route freeform text to the right GSD command automatically |
+| `gsd-do` | Agents, Claude, Codex | Route freeform text to the right GSD command automatically |
 | `gsd-docs-update` | Agents, Claude, Codex | Generate or update project documentation verified against the codebase |
 | `gsd-eval-review` | Agents, Claude, Codex | Audit an executed AI phase's evaluation coverage and produce an EVAL-REVIEW.md remediation plan. |
 | `gsd-execute-phase` | Agents, Claude, Codex | Execute all plans in a phase with wave-based parallelization |
@@ -36,19 +36,19 @@ Skills in this category: 88
 | `gsd-import` | Agents, Claude, Codex | Ingest external plans with conflict detection against project decisions before writing anything. |
 | `gsd-inbox` | Agents, Claude, Codex | Triage and review open GitHub issues and PRs against project templates and contribution guidelines. |
 | `gsd-ingest-docs` | Agents, Claude, Codex | Bootstrap or merge a .planning/ setup from existing ADRs, PRDs, SPECs, and docs in a repo. |
-| `gsd-insert-phase` | Claude, Codex | Insert urgent work as decimal phase (e.g., 72.1) between existing phases |
-| `gsd-join-discord` | Claude, Codex | Join the GSD Discord community |
-| `gsd-list-phase-assumptions` | Claude, Codex | Surface the agent's assumptions about a phase approach before planning |
-| `gsd-list-workspaces` | Claude, Codex | List active GSD workspaces and their status |
+| `gsd-insert-phase` | Agents, Claude, Codex | Insert urgent work as decimal phase (e.g., 72.1) between existing phases |
+| `gsd-join-discord` | Agents, Claude, Codex | Join the GSD Discord community |
+| `gsd-list-phase-assumptions` | Agents, Claude, Codex | Surface the agent's assumptions about a phase approach before planning |
+| `gsd-list-workspaces` | Agents, Claude, Codex | List active GSD workspaces and their status |
 | `gsd-manager` | Agents, Claude, Codex | Interactive command center for managing multiple phases from one terminal |
 | `gsd-map-codebase` | Agents, Claude, Codex | Analyze codebase with parallel mapper agents to produce .planning/codebase/ documents |
 | `gsd-milestone-summary` | Agents, Claude, Codex | Generate a comprehensive project summary from milestone artifacts for team onboarding and review |
 | `gsd-mvp-phase` | Agents, Claude, Codex | Plan a phase as a vertical MVP slice — user story, SPIDR splitting, then plan-phase |
 | `gsd-new-milestone` | Agents, Claude, Codex | Start a new milestone cycle — update PROJECT.md and route to requirements |
 | `gsd-new-project` | Agents, Claude, Codex | Initialize a new project with deep context gathering and PROJECT.md |
-| `gsd-new-workspace` | Claude, Codex | Create an isolated workspace with repo copies and independent .planning/ |
-| `gsd-next` | Claude, Codex | Automatically advance to the next logical step in the GSD workflow |
-| `gsd-note` | Claude, Codex | Zero-friction idea capture. Append, list, or promote notes to todos. |
+| `gsd-new-workspace` | Agents, Claude, Codex | Create an isolated workspace with repo copies and independent .planning/ |
+| `gsd-next` | Agents, Claude, Codex | Automatically advance to the next logical step in the GSD workflow |
+| `gsd-note` | Agents, Claude, Codex | Zero-friction idea capture. Append, list, or promote notes to todos. |
 | `gsd-ns-context` | Agents, Claude, Codex | codebase intelligence \\| map graphify docs learnings |
 | `gsd-ns-ideate` | Agents, Claude, Codex | exploration capture \\| explore sketch spike spec capture |
 | `gsd-ns-manage` | Agents, Claude, Codex | config workspace \\| workstreams thread update ship inbox |
@@ -57,24 +57,24 @@ Skills in this category: 88
 | `gsd-ns-workflow` | Agents, Claude, Codex | workflow \\| discuss plan execute verify phase progress |
 | `gsd-pause-work` | Agents, Claude, Codex | Create context handoff when pausing work mid-phase |
 | `gsd-phase` | Agents, Claude, Codex | CRUD for phases in ROADMAP.md — add, insert, remove, or edit phases |
-| `gsd-plan-milestone-gaps` | Claude, Codex | Create phases to close all gaps identified by milestone audit |
+| `gsd-plan-milestone-gaps` | Agents, Claude, Codex | Create phases to close all gaps identified by milestone audit |
 | `gsd-plan-phase` | Agents, Claude, Codex | Create detailed phase plan (PLAN.md) with verification loop |
 | `gsd-plan-review-convergence` | Agents, Claude, Codex | Cross-AI plan convergence loop — replan with review feedback until no HIGH concerns remain. |
-| `gsd-plant-seed` | Claude, Codex | Capture a forward-looking idea with trigger conditions — surfaces automatically at the right milestone |
+| `gsd-plant-seed` | Agents, Claude, Codex | Capture a forward-looking idea with trigger conditions — surfaces automatically at the right milestone |
 | `gsd-pr-branch` | Agents, Claude, Codex | Create a clean PR branch by filtering out .planning/ commits — ready for code review |
 | `gsd-profile-user` | Agents, Claude, Codex | Generate developer behavioral profile and create Claude-discoverable artifacts |
 | `gsd-progress` | Agents, Claude, Codex | Check progress, advance workflow, or dispatch freeform intent — the unified GSD situational command |
 | `gsd-quick` | Agents, Claude, Codex | Execute a quick task with GSD guarantees (atomic commits, state tracking) but skip optional agents |
-| `gsd-reapply-patches` | Claude, Codex | Reapply local modifications after a GSD update |
-| `gsd-remove-phase` | Claude, Codex | Remove a future phase from roadmap and renumber subsequent phases |
-| `gsd-remove-workspace` | Claude, Codex | Remove a GSD workspace and clean up worktrees |
-| `gsd-research-phase` | Claude, Codex | Research how to implement a phase (standalone - usually use /gsd-plan-phase instead) |
+| `gsd-reapply-patches` | Agents, Claude, Codex | Reapply local modifications after a GSD update |
+| `gsd-remove-phase` | Agents, Claude, Codex | Remove a future phase from roadmap and renumber subsequent phases |
+| `gsd-remove-workspace` | Agents, Claude, Codex | Remove a GSD workspace and clean up worktrees |
+| `gsd-research-phase` | Agents, Claude, Codex | Research how to implement a phase (standalone - usually use /gsd-plan-phase instead) |
 | `gsd-resume-work` | Agents, Claude, Codex | Resume work from previous session with full context restoration |
 | `gsd-review` | Agents, Claude, Codex | Request cross-AI peer review of phase plans from external AI CLIs |
 | `gsd-review-backlog` | Agents, Claude, Codex | Review and promote backlog items to active milestone |
 | `gsd-secure-phase` | Agents, Claude, Codex | Retroactively verify threat mitigations for a completed phase |
-| `gsd-session-report` | Claude, Codex | Generate a session report with token usage estimates, work summary, and outcomes |
-| `gsd-set-profile` | Claude, Codex | Switch model profile for GSD agents (quality/balanced/budget/inherit) |
+| `gsd-session-report` | Agents, Claude, Codex | Generate a session report with token usage estimates, work summary, and outcomes |
+| `gsd-set-profile` | Agents, Claude, Codex | Switch model profile for GSD agents (quality/balanced/budget/inherit) |
 | `gsd-settings` | Agents, Claude, Codex | Configure GSD workflow toggles and model profile |
 | `gsd-ship` | Agents, Claude, Codex | Create PR, run review, and prepare for merge after verification passes |
 | `gsd-sketch` | Agents, Claude, Codex | Sketch UI/design ideas with throwaway HTML mockups, or propose what to sketch next (frontier mode) |

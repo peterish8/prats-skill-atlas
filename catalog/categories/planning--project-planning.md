@@ -1,12 +1,14 @@
 # planning/project-planning
 
-Skills in this category: 12
+Skills in this category: 14
 
 | Skill | Available in | Description |
 | --- | --- | --- |
-| `precision-plan` | Claude, Codex | Write an implementation plan so exact that a small or cheap coding agent (Codex mini, Haiku, a "luna" worker) can build it with the precision of a top model. Grounds every instruction in the real code, settles decisions with reasons, simulates any formula before committing to it, and writes GSD-format phases and plans with files, signatures, tests and done-checks. Asks one question first: Less, Medium or More detail. Use when the user says "precision plan", "detailed plan any agent can code", "plan so a normal agent codes like Opus", "GSD-style plan", "hardened implementation plan", or invokes /precision-plan. |
+| `plan-day` | Claude, Codex | Plans the user's day into today's Obsidian daily note so the tasks show up live in the Notch app (their Dynamic-Island-style notch). Reads the notch settings in %APPDATA%\Notch\todo.json, finds or creates today's daily note, and writes a timed task list under the "## Plan" heading in the exact markdown the notch parses. Use when the user says "plan my day", "plan today", "schedule my day", "/plan-day", "put my day in the notch", or asks for a to-do list for today. |
+| `planning-and-task-breakdown` | Agents, Claude, Codex | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel work is possible. |
+| `precision-plan` | Agents, Claude, Codex | Write an implementation plan so exact that a small or cheap coding agent (Codex mini, Haiku, a "luna" worker) can build it with the precision of a top model. Grounds every instruction in the real code, settles decisions with reasons, simulates any formula before committing to it, and writes GSD-format phases and plans with files, signatures, tests and done-checks. Asks one question first: Less, Medium or More detail. Use when the user says "precision plan", "detailed plan any agent can code", "plan so a normal agent codes like Opus", "GSD-style plan", "hardened implementation plan", or invokes /precision-plan. |
 | `product-manager` | Agents, Claude, Codex | Use this agent when you need to make product strategy decisions, prioritize features, or define roadmap plans based on user needs and business goals. |
-| `product-to-launch` | Claude, Codex | Run a product from canonical scope through architecture, implementation, verification, deployment, marketing, and sales. |
+| `product-to-launch` | Agents, Claude, Codex | Run a product from canonical scope through architecture, implementation, verification, deployment, marketing, and sales. |
 | `request-refactor-plan` | Agents, Claude, Codex | Create a detailed refactor plan with tiny commits via user interview, then file it as a GitHub issue. Use when user wants to plan a refactor, create a refactoring RFC, or break a refactor into safe incremental steps. |
 | `scaffold-exercises` | Agents, Claude, Codex | Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section. |
 | `seo-plan` | Agents, Claude, Codex | > |
