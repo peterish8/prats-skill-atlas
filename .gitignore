@@ -41,3 +41,18 @@ website/tsconfig.tsbuildinfo
 
 # graft's local graph cache — regenerable, not committed (run `graft build`).
 /graft/
+# Local runtime copies and generated views are never Atlas source.
+/.agents/
+/.claude/
+/.codex/
+/.grok/
+/.antigravity/
+/.generated/
+/graft/
+/website/node_modules/
+/website/.next/
+/website/dist/
+/website/out/
+/website/public/data/
+/website/src/generated/
+/website/tsconfig.tsbuildinfo
