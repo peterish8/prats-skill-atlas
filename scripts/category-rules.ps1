@@ -36,6 +36,8 @@ function Get-SkillPlacement {
     if ($Name -eq 'cinematic-ui-motion') { return [pscustomobject]@{ Category = 'design'; Subcategory = 'visual-and-motion' } }
     if ($Name -eq 'curiosity-driven-ux') { return [pscustomobject]@{ Category = 'design'; Subcategory = 'experience-and-behavior' } }
 
+    if ($Name -eq 'codechef-assessment-evidence') { return [pscustomobject]@{ Category = 'specialists'; Subcategory = 'domain-workflows' } }
+    if ($Name -match '^(engineering-master|software-factory)$') { return [pscustomobject]@{ Category = 'agent-workflows'; Subcategory = 'coordination' } }
     if ($Name -eq 'reverse-skill-router') { return [pscustomobject]@{ Category = 'security'; Subcategory = 'reverse-engineering' } }
     if ($Name -eq 'agent-loop') { return [pscustomobject]@{ Category = 'agent-workflows'; Subcategory = 'orchestration' } }
     if ($Name -eq 'solo-build') { return [pscustomobject]@{ Category = 'agent-workflows'; Subcategory = 'coordination' } }

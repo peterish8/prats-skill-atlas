@@ -1,4 +1,0 @@
-interface:
-  display_name: "Editorial Motion Explainers"
-  short_description: "Build paper-collage stories with narrated motion"
-  default_prompt: "Use $editorial-motion-explainers to build a scrollable editorial story with annotated motion frames and optional narration."

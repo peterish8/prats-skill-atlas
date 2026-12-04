@@ -1,0 +1,7 @@
+{
+  "remove": [
+    "sections/design-and-handoff.md",
+    "sections/design-and-handoff.md.tmpl",
+    "sections/manifest.json"
+  ]
+}

@@ -1,42 +1,43 @@
-# Local tooling and generated scratch files
-.DS_Store
-Thumbs.db
-*.log
-*.tmp
-
-# Do not commit regenerated dependency or build output
-node_modules/
-.venv/
-ms-playwright/
-dist/
-__pycache__/
-*.pyc
-*.pyo
-*.map
-*.exe
-*.dll
-*.pyd
-*.so
-*.dylib
-*.pak
-*.bin
-
-# Local editor state
-.idea/
-.vscode/
-
-# Per-user onboarding selections are local state, not atlas source.
-.prats/
-
-# Website content is generated from the checked-in skill packages.
-.vercel/
-website/public/data/
-website/src/generated/
-website/test-results/
-website/playwright-report/
-website/.next/
-website/out/
-website/tsconfig.tsbuildinfo
-
-# graft's local graph cache — regenerable, not committed (run `graft build`).
-/graft/
+# Local tooling and generated scratch files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Do not commit regenerated dependency or build output
+.generated/
+node_modules/
+.venv/
+ms-playwright/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.map
+*.exe
+*.dll
+*.pyd
+*.so
+*.dylib
+*.pak
+*.bin
+
+# Local editor state
+.idea/
+.vscode/
+
+# Per-user onboarding selections are local state, not atlas source.
+.prats/
+
+# Website content is generated from the shared skill source and runtime overlays.
+.vercel/
+website/public/data/
+website/src/generated/
+website/test-results/
+website/playwright-report/
+website/.next/
+website/out/
+website/tsconfig.tsbuildinfo
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

@@ -123,7 +123,7 @@ The authoritative index is `catalog/skills.json`. It contained, at the last succ
 
 Regenerate counts from source; do not hardcode these as permanently fixed. Do not falsely show all 558 skills as available in Grok or Antigravity.
 
-Runtime source layout:
+The canonical source and generated runtime layout:
 
 ```text
 .claude/skills/<category>/<subcategory>/<skill>/SKILL.md

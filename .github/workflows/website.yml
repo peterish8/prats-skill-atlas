@@ -1,22 +1,22 @@
-name: Website checks
-on:
-  push:
-    paths: ['website/**', 'catalog/skills.json', '.claude/skills/**', '.codex/skills/**', '.agents/skills/**', '.grok/skills/**', '.antigravity/skills/**', '.github/workflows/website.yml']
-  pull_request:
-    paths: ['website/**', 'catalog/skills.json', '.claude/skills/**', '.codex/skills/**', '.agents/skills/**', '.grok/skills/**', '.antigravity/skills/**', '.github/workflows/website.yml']
-jobs:
-  website:
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: website
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-          cache: npm
-          cache-dependency-path: website/package-lock.json
-      - run: npm ci
-      - run: npm run build
-      - run: npm test
+name: Website checks
+on:
+  push:
+    paths: ['website/**', 'catalog/skills.json', 'catalog/source-index.json', 'skills/**', 'variants/**', 'scripts/build_atlas.py', '.github/workflows/website.yml']
+  pull_request:
+    paths: ['website/**', 'catalog/skills.json', 'catalog/source-index.json', 'skills/**', 'variants/**', 'scripts/build_atlas.py', '.github/workflows/website.yml']
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npm test

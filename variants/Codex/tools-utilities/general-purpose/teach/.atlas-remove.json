@@ -1,0 +1,9 @@
+{
+  "remove": [
+    "GLOSSARY-FORMAT.md",
+    "LEARNING-RECORD-FORMAT.md",
+    "MISSION-FORMAT.md",
+    "RESOURCES-FORMAT.md",
+    "agents/openai.yaml"
+  ]
+}

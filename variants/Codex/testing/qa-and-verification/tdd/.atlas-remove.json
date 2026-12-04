@@ -1,0 +1,7 @@
+{
+  "remove": [
+    "agents/openai.yaml",
+    "mocking.md",
+    "tests.md"
+  ]
+}

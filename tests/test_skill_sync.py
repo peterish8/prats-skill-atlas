@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKAGE = ROOT / ".agents/skills/agent-workflows/coordination/sync-agent-skills/scripts"
+PACKAGE = ROOT / "skills/agent-workflows/coordination/sync-agent-skills/scripts"
 spec = importlib.util.spec_from_file_location("atlas_sync_test_subject", PACKAGE / "sync_atlas.py")
 sync = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(sync)
@@ -136,9 +136,13 @@ class SynchronizationTests(unittest.TestCase):
         (repo / "scripts").mkdir(parents=True)
         (repo / "AGENTS.md").write_text("fixture contract")
         (repo / "scripts/category-rules.ps1").write_text("fixture")
+        (repo / "AGENTS.md").write_text("fixture")
+        (repo / "catalog").mkdir()
+        (repo / "catalog/source-index.json").write_text('{"schemaVersion":1,"skills":[]}')
+        (repo / "skills").mkdir()
         for runtime in sync.RUNTIME_NAMES.values():
             (repo / runtime / "skills").mkdir(parents=True)
-        package(repo / ".claude/skills/testing/qa-and-verification", "atlas-only")
+        package(repo / ".generated/runtimes/Claude/skills/testing/qa-and-verification", "atlas-only")
         c, d, a = self.root / "claude", self.root / "codex", self.root / "agents"
         package(c, "claude-only")
         package(d, "codex-only")
@@ -152,7 +156,7 @@ class SynchronizationTests(unittest.TestCase):
         with patch.object(sync, "placement_map", side_effect=placement):
             preview = sync.synchronize(args)
             self.assertFalse((c / "atlas-only").exists())
-            self.assertFalse((repo / ".codex/skills/testing").exists())
+            self.assertFalse((repo / ".generated/runtimes/Codex/skills/testing").exists())
             self.assertEqual(preview["after"]["claude"], 4)
             args.dry_run = False
             result = sync.synchronize(args)

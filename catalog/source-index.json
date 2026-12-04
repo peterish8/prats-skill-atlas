@@ -1,0 +1,6187 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "name": "_gstack-command",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ab-test-planning",
+      "category": "product-growth",
+      "subcategory": "experimentation",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "accelint-nextjs-best-practices",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "accessibility-growth",
+      "category": "product-growth",
+      "subcategory": "ethical-growth",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "accessibility-tester",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "acquisition-to-onboarding",
+      "category": "product-growth",
+      "subcategory": "funnel-and-activation",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "activation-design",
+      "category": "product-growth",
+      "subcategory": "funnel-and-activation",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "adaptive-agent-workflow",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "agent-loop",
+      "category": "agent-workflows",
+      "subcategory": "orchestration",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents",
+        "Grok",
+        "Antigravity"
+      ]
+    },
+    {
+      "name": "agent-reach",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "agents-sdk",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ai-native-sdlc",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "amazon-bedrock",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "animation-designer",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "api-and-interface-design",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "application-security",
+      "category": "security",
+      "subcategory": "appsec-and-privacy",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "architect",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "architect-reviewer",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "arena",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ask-matt",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "authorized-bug-bounty-research",
+      "category": "security",
+      "subcategory": "appsec-and-privacy",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "automate-me",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-ai-ml",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-auth",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-billing-and-cost-management",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-blocks",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-cdk",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-cloudformation",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-compute",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-containers",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-database",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-deployment",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-iam",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-messaging-and-streaming",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-networking",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-observability",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-sdk-js-v3-usage",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-sdk-python-usage",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-sdk-swift-usage",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-security",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-serverless",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "aws-storage",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "babysit-pr",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "backend-developer",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "behuman",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "billing-compliance",
+      "category": "product-growth",
+      "subcategory": "monetization",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "blast-radius",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "brainstorming",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "brand-architect",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "brandkit",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "bro",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "browser",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "browser-testing-with-devtools",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "bug-bounty-report-writing",
+      "category": "security",
+      "subcategory": "appsec-and-privacy",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "building-native-ui",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "caveman",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "caveman-poteto-unslop",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "changelog-generator",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-accent-heroes",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-arcade-motion",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-claude-editing",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-polish",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-storage-cleanup",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-store-screenshots",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-unreasonable-craft",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-unslop",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "charles-ux-animation",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ci-cd-and-automation",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "cinematic-ui-motion",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents",
+        "Grok",
+        "Antigravity"
+      ]
+    },
+    {
+      "name": "classifying-agent-tasks",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "claude-handoff",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "cli-delegate",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "cloudflare",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "cloudflare-email-service",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "cloudflare-one",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "cloudflare-one-migrations",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "code-review",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "code-review-and-quality",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "code-simplification",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "codebase-design",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "codebase-memory",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "codechef-assessment-evidence",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "codex-review",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "comment-pr",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "computer-use",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "connect-apps",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "constraint-driven-development",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "content-marketer",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "context-engineering",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "cook",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "council",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "create-pr",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "create-verification-skill",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "creative-portfolio-resume",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "cross-checking-agent-work",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "curiosity-driven-ux",
+      "category": "design",
+      "subcategory": "experience-and-behavior",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents",
+        "Grok",
+        "Antigravity"
+      ]
+    },
+    {
+      "name": "customer-success-manager",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "dark-pattern-prevention",
+      "category": "product-growth",
+      "subcategory": "ethical-growth",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "decomposing-agent-work",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "defuddle",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "deploy-to-vercel",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "deployment-engineer",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "deprecation-and-migration",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "design-an-interface",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "design-taste-frontend",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "design-taste-frontend-v1",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "detail-handoff",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "diagnose",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "diagnosing-bugs",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "docs-drift-editor",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "documentation-and-adrs",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "domain-modeling",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "doubt-driven-development",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "durable-objects",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "eas-update-insights",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "edit-article",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "editorial-motion-explainers",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "engineering-master",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "escalating-agent-models",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "executing-agent-work",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "experiment-analysis",
+      "category": "product-growth",
+      "subcategory": "experimentation",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "experiment-log",
+      "category": "product-growth",
+      "subcategory": "measurement-and-ops",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-api-routes",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-cicd-workflows",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-deployment",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-dev-client",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-module",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-react-native-expert",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-tailwind-setup",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-ui-jetpack-compose",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "expo-ui-swiftui",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "figma",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "figma-implement-design",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "figure-it-out",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "file-pr",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "find-skills",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-agent",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-build",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-build-interact",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-build-onboarding",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-build-scrape",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-build-search",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-company-directories",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-competitive-intel",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-crawl",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-dashboard-reporting",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-deep-research",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-demo-walkthrough",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-download",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-interact",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-knowledge-base",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-knowledge-ingest",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-lead-gen",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-lead-research",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-map",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-market-research",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-monitor",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-parse",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-qa",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-research-index",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-research-papers",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-scrape",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-search",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-seo-audit",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-shop",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-website-design-clone",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "firecrawl-workflows",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "framer-motion-animator",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "frontend-design",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "frontend-design-fidelity",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents",
+        "Grok",
+        "Antigravity"
+      ]
+    },
+    {
+      "name": "frontend-ui-animator",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "full-output-enforcement",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "full-send",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "full-stop",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "fullstack-developer",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "fullstack-engineer-profile",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "fullstack-perf-audit",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gathering-project-context",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gavelnews-editorial",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gavelogy-judgment",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "git-guardrails-claude-code",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "git-workflow-manager",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "google-html-css-style",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "google-javascript-style",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "google-json-api-style",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "google-markdown-style",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "google-python-style",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "google-typescript-style",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gpt-image-2-prompt-generation",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gpt-taste",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "graft",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "graphify",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "grill-me",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "grill-me-codex",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "grill-with-docs",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "grill-with-docs-codex",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "grilling",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "grindroom-dev",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "growth-dashboard-design",
+      "category": "product-growth",
+      "subcategory": "measurement-and-ops",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "growth-decision-making",
+      "category": "product-growth",
+      "subcategory": "measurement-and-ops",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsap-core",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsap-frameworks",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsap-performance",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsap-plugins",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsap-react",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsap-scrolltrigger",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsap-timeline",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsap-utils",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-add-backlog",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-add-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-add-tests",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-add-todo",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ai-integration-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-analyze-dependencies",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-audit-fix",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-audit-milestone",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-audit-uat",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-autonomous",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-capture",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-check-todos",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-cleanup",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-code-review",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-complete-milestone",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-config",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-debug",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-discuss-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-do",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-docs-update",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-eval-review",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-execute-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-explore",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-extract-learnings",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-fast",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-forensics",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-graphify",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-health",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-help",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-import",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-inbox",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ingest-docs",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-insert-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-join-discord",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-list-phase-assumptions",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-list-workspaces",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-manager",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-map-codebase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-milestone-summary",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-mvp-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-new-milestone",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-new-project",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-new-workspace",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-next",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-note",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ns-context",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ns-ideate",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ns-manage",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ns-project",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ns-review",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ns-workflow",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-pause-work",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-plan-milestone-gaps",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-plan-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-plan-review-convergence",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-plant-seed",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-pr-branch",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-profile-user",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-progress",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-quick",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-reapply-patches",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-remove-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-remove-workspace",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-research-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-resume-work",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-review",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-review-backlog",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-secure-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-session-report",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-set-profile",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-settings",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ship",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-sketch",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-spec-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-spike",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-stats",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-surface",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-thread",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ui-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ui-review",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-ultraplan-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-undo",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-update",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-validate-phase",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-verify-work",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-workspace",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gsd-workstreams",
+      "category": "agent-workflows",
+      "subcategory": "gsd",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-autoplan",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-benchmark",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-benchmark-models",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-browse",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-canary",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-careful",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-claude",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-codex",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-connect-chrome",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-context-restore",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-context-save",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-cso",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-design-consultation",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-design-html",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-design-review",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-design-shotgun",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-devex-review",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-diagram",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-document-generate",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-document-release",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-freeze",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-guard",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-health",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-investigate",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-ios-clean",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-ios-design-review",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-ios-fix",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-ios-qa",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-ios-sync",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-land-and-deploy",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-landing-report",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-learn",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-make-pdf",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-office-hours",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-open-gstack-browser",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-pair-agent",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-plan-ceo-review",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-plan-design-review",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-plan-devex-review",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-plan-eng-review",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-plan-tune",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-qa",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-qa-only",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-retro",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-review",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-scrape",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-setup-browser-cookies",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-setup-deploy",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-setup-gbrain",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-ship",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-skillify",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-spec",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-sync-gbrain",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-unfreeze",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "gstack-upgrade",
+      "category": "agent-workflows",
+      "subcategory": "gstack",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "guardrail-metrics",
+      "category": "product-growth",
+      "subcategory": "experimentation",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "handoff",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "harden-web-experience",
+      "category": "security",
+      "subcategory": "appsec-and-privacy",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "hatch-pet",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "herdr",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "high-end-visual-design",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "how",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "hypothesis-design",
+      "category": "product-growth",
+      "subcategory": "experimentation",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "idea-refine",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "image-to-code",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "imagegen-frontend-mobile",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "imagegen-frontend-web",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "implement",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "implement-spec",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "incremental-implementation",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "industrial-brutalist-ui",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "interrogate",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "interview-me",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "jobs-to-be-done",
+      "category": "product-growth",
+      "subcategory": "user-research",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "json-canvas",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "klyna-headless-review",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "klyna-issue",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "klyna-pr-followup",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "klyna-pr-merge",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "klyna-review",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "kotlin-specialist",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "landing-page-copywriter",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "landing-page-design",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "launch-with-aws",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "leaving-pr-comments",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "legal-compliance",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "legal-video",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "lfx-proposal",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "lfx-research-architect",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "lifecycle-messaging",
+      "category": "product-growth",
+      "subcategory": "retention-and-referral",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "loop-me",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "maintain-verification-skill",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "market-and-competitor-research",
+      "category": "product-growth",
+      "subcategory": "user-research",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "mcp-builder",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "measurable-performance-engineering",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "micro-interactions",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "microinteractions",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "migrate-to-shoehorn",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "minimalist-ui",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "modernize",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "motion",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "motion-animate-ux-stack",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents",
+        "Grok",
+        "Antigravity"
+      ]
+    },
+    {
+      "name": "motion-promo",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "native-data-fetching",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "nextjs-developer",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "nextjs-framer-motion-animations",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "no-comments",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "observability-and-instrumentation",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "obsidian-bases",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "obsidian-cli",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "obsidian-markdown",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "obsidian-vault",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "onboarding-personalization",
+      "category": "product-growth",
+      "subcategory": "funnel-and-activation",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "optimise-claude",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "orca-cli",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "orca-coordinator",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "orchestration",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "organize-pdf-notes",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "parallelizing-agent-work",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "paywall-optimization",
+      "category": "product-growth",
+      "subcategory": "monetization",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "performance-optimization",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "plan-day",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "playwright",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "polaris-campus-assistant",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ponytail",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ponytail-anycodebase",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "ponytail-audit",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ponytail-debt",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ponytail-gain",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ponytail-help",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ponytail-review",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "poteto-mode",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "precision-plan",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "pricing-and-packaging",
+      "category": "product-growth",
+      "subcategory": "monetization",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-boundary-discipline",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-build-the-lever",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-encode-lessons-in-structure",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-exhaust-the-design-space",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-experience-first",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-fix-root-causes",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-foundational-thinking",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-guard-the-context-window",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-laziness-protocol",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-make-operations-idempotent",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-migrate-callers-then-delete-legacy-apis",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-minimize-reader-load",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-model-the-domain",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-never-block-on-the-human",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-outcome-oriented-execution",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-prove-it-works",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-redesign-from-first-principles",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-separate-before-serializing-shared-state",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-sequence-verifiable-units",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-subtract-before-you-add",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "principle-type-system-discipline",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "privacy-and-consent",
+      "category": "product-growth",
+      "subcategory": "ethical-growth",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "product-growth-experimentation",
+      "category": "product-growth",
+      "subcategory": "orchestration",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "product-instrumentation",
+      "category": "product-growth",
+      "subcategory": "measurement-and-ops",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "product-manager",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "product-to-launch",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "proper-resume-docx",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "prototype",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "pushit",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "pyq-convert",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "qa",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "qa-expert",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "reanimate",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "recall",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "recovering-agent-failures",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "redesign-existing-projects",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "reflect",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "request-refactor-plan",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "research",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "resolving-merge-conflicts",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "resume-ats-optimizer",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "resume-bullet-writer",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "resume-formatter",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "resume-section-builder",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "retention-loops",
+      "category": "product-growth",
+      "subcategory": "retention-and-referral",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "reverse-skill-router",
+      "category": "security",
+      "subcategory": "reverse-engineering",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "review",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "routing-agent-tools",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "sales-engineer",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "sandbox-sdk",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "save-credits",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "scaffold-exercises",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "scroll-experience",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "search-domain-validator",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "security-and-hardening",
+      "category": "security",
+      "subcategory": "appsec-and-privacy",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "security-auditor",
+      "category": "security",
+      "subcategory": "appsec-and-privacy",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "security-headers-configuration",
+      "category": "security",
+      "subcategory": "appsec-and-privacy",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-ahrefs",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-audit",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-backlinks",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-bing",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-cluster",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-competitor-pages",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-content",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-content-brief",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-dataforseo",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-drift",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-ecommerce",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-firecrawl",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-flow",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-geo",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-google",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-hreflang",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-image-gen",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-images",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-local",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-maps",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-page",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-plan",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-profound",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-programmatic",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-schema",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-seranking",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-sitemap",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-specialist",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-sxo",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-technical",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "seo-unlighthouse",
+      "category": "research-data",
+      "subcategory": "research-seo-and-content",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "session-lessons",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "setup-matt-pocock-skills",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "setup-pre-commit",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "setup-pstack",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "setup-ts-deep-modules",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "shared-terminals",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "shipping-and-launch",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "show-me-your-work",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "signing-in-to-aws",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "skill-creator",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "software-factory",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "sol-loop",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "solo-build",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents",
+        "Grok",
+        "Antigravity"
+      ]
+    },
+    {
+      "name": "sora",
+      "category": "integrations",
+      "subcategory": "platform-tools",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "source-command-comment-pr",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "source-command-gpt-image-2",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "source-command-lfx-research-architect",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "source-command-save-credits",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "source-command-summarize-context",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "source-driven-development",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "spec-driven-development",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "starterp",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "stateful-button-ux",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "stitch-design-taste",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "summarize-context",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "swarm",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "sync-agent-skills",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "syncvas-frontend-craft",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "systematic-debugging",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "tactile-reference-ui",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "tactile-ui-system",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "tailor-resume",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "tailwindcss-mobile-first",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "takeover",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "tdd",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "teach",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "tech-resume-optimizer",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "technical-writing",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "test-driven-development",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "thermo-nuclear-code-quality-review",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "to-issues",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "to-prd",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "to-questionnaire",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "to-spec",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "to-tickets",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "tradingview-chart-markup",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "triage",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "trial-strategy",
+      "category": "product-growth",
+      "subcategory": "monetization",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "turnstile-spin",
+      "category": "security",
+      "subcategory": "appsec-and-privacy",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "typescript-best-practices",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ubiquitous-language",
+      "category": "architecture",
+      "subcategory": "system-design",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ui-designer",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ui-ux-tester",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "ultra-product-uiux",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "unslop",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "unslop-ui",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "upgrading-expo",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "use-dom",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "user-interview-analysis",
+      "category": "product-growth",
+      "subcategory": "user-research",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "using-agent-skills",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "vercel",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "vercel-cli-with-tokens",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "vercel-composition-patterns",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "vercel-optimize",
+      "category": "devops",
+      "subcategory": "delivery-and-tooling",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "vercel-react-native-skills",
+      "category": "mobile",
+      "subcategory": "native-and-cross-platform",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "vercel-react-view-transitions",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "verifying-agent-work",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "viral-sharing",
+      "category": "product-growth",
+      "subcategory": "retention-and-referral",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "wait-what",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "wayfinder",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "web-animation-design",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "web-design-guidelines",
+      "category": "frontend",
+      "subcategory": "web-ui",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "web-perf",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "web-performance-optimization",
+      "category": "testing",
+      "subcategory": "qa-and-verification",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "website-bug-finder",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "website-design-unslop",
+      "category": "design",
+      "subcategory": "visual-and-motion",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "why",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "wizard",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "workers-best-practices",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "wrangler",
+      "category": "backend",
+      "subcategory": "apis-and-platforms",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "write-a-skill",
+      "category": "tools-utilities",
+      "subcategory": "general-purpose",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "writing-beats",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "writing-for-agents",
+      "category": "agent-workflows",
+      "subcategory": "coordination",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "writing-fragments",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "writing-guidelines",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "writing-plans",
+      "category": "planning",
+      "subcategory": "project-planning",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "writing-shape",
+      "category": "docs",
+      "subcategory": "writing-and-specs",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "xauusd-intraday",
+      "category": "specialists",
+      "subcategory": "domain-workflows",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    },
+    {
+      "name": "zero-to-hero-series",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "zoom-out",
+      "category": "other",
+      "subcategory": "uncategorized",
+      "targets": [
+        "Claude",
+        "Codex",
+        "Agents"
+      ]
+    }
+  ]
+}

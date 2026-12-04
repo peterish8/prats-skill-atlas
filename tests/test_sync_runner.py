@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-ENTRY = ROOT / ".agents/skills/agent-workflows/coordination/sync-agent-skills/scripts/run_sync.py"
+ENTRY = ROOT / "skills/agent-workflows/coordination/sync-agent-skills/scripts/run_sync.py"
 spec = importlib.util.spec_from_file_location("one_command_sync_test", ENTRY)
 runner = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(runner)
@@ -29,8 +29,11 @@ class RunnerTests(unittest.TestCase):
         self.repo = self.root / "home/Documents/Codex/prats-skill-atlas"
         (self.repo / "scripts").mkdir(parents=True)
         (self.repo / "AGENTS.md").write_text("fixture")
-        for name in ["category-rules.ps1", "organize-runtime-trees.ps1", "build-catalog.ps1", "validate.ps1"]:
-            (self.repo / "scripts" / name).write_text("fixture")
+        (self.repo / "scripts/build_atlas.py").write_text("# fixture")
+        (self.repo / "scripts/category-rules.ps1").write_text("# fixture")
+        (self.repo / "catalog").mkdir(exist_ok=True)
+        (self.repo / "catalog/source-index.json").write_text('{"schemaVersion":1,"skills":[{"name":"example"}]}')
+        (self.repo / "skills").mkdir()
         for runtime in runner.engine.RUNTIME_NAMES.values():
             (self.repo / runtime / "skills").mkdir(parents=True)
         self.c, self.d, self.a = [self.root / name for name in ["claude", "codex", "agents"]]
@@ -53,12 +56,12 @@ class RunnerTests(unittest.TestCase):
         d = skill(self.d, "shared", "Codex version")
         skill(self.c, "claude-only")
         skill(self.d, "codex-only")
-        skill(self.repo / ".claude/skills/testing/qa-and-verification", "atlas-only")
+        skill(self.repo / ".generated/runtimes/Claude/skills/testing/qa-and-verification", "atlas-only")
         self.a.mkdir()
         original = [(c / "SKILL.md").read_bytes(), (d / "SKILL.md").read_bytes()]
         def placement(_repo, sources):
             return {name: ["testing", "qa-and-verification"] for name in sources}
-        with patch.object(runner.engine, "placement_map", side_effect=placement), patch.object(runner, "refresh_catalog") as refresh:
+        with patch.object(runner, "prepare_atlas"), patch.object(runner.engine, "placement_map", side_effect=placement), patch.object(runner, "refresh_catalog") as refresh:
             self.args.dry_run = True
             preview = runner.run_atlas(self.args)
             self.assertEqual(preview["status"], "preview")
@@ -72,7 +75,7 @@ class RunnerTests(unittest.TestCase):
             refresh.assert_called_once_with(self.repo.resolve())
         self.assertEqual((c / "SKILL.md").read_bytes(), original[0])
         self.assertEqual((d / "SKILL.md").read_bytes(), original[1])
-        with patch.object(runner.engine, "placement_map") as placement_call, patch.object(runner, "catalog_needs_refresh", return_value=False), patch.object(runner, "refresh_catalog") as refresh:
+        with patch.object(runner, "prepare_atlas"), patch.object(runner.engine, "placement_map") as placement_call, patch.object(runner, "catalog_needs_refresh", return_value=False), patch.object(runner, "refresh_catalog") as refresh:
             again = runner.run_atlas(self.args)
             self.assertEqual(again["status"], "already_synced")
             placement_call.assert_not_called()
@@ -87,20 +90,20 @@ class RunnerTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 runner.run_atlas(self.args)
         self.assertFalse((self.d / "unsafe").exists())
-        self.assertFalse((self.repo / ".claude/skills/testing").exists())
+        self.assertFalse((self.repo / ".generated/runtimes/Claude/skills/testing").exists())
 
     def test_stale_catalog_is_repaired_even_when_no_skill_names_are_missing(self):
         for root in [self.c, self.d, self.a]:
             root.mkdir()
-        with patch.object(runner, "refresh_catalog") as refresh:
+        with patch.object(runner, "prepare_atlas"), patch.object(runner, "refresh_catalog") as refresh:
             report = runner.run_atlas(self.args)
         self.assertEqual(report["status"], "already_synced")
         self.assertTrue(report["catalog_refreshed"])
         refresh.assert_called_once()
 
     def test_catalog_freshness_checks_names_and_entrypoint_changes(self):
-        entry = skill(self.repo / ".claude/skills/testing/qa-and-verification", "example") / "SKILL.md"
-        (self.repo / "catalog").mkdir()
+        entry = skill(self.repo / ".generated/runtimes/Claude/skills/testing/qa-and-verification", "example") / "SKILL.md"
+        (self.repo / "catalog").mkdir(exist_ok=True)
         index = self.repo / "catalog/skills.json"
         index.write_text(json.dumps({"skills": [{"name": "example"}], "skillCount": 1}))
         os.utime(entry, ns=(1_000_000_000, 1_000_000_000))
@@ -114,14 +117,14 @@ class RunnerTests(unittest.TestCase):
             runner.run_atlas(self.args)
         self.assertFalse(self.args.report.exists())
 
-    def test_count_refresh_preserves_unrelated_readme_text_and_line_endings(self):
+    def test_legacy_readme_refresh_helper_does_not_rewrite_content(self):
         original = b'# Atlas\r\nWebsite work stays untouched.\r\n| [`.claude/skills`](.claude/skills) | 8 | packages |\r\n| **Unique skill names** | **8** | total |\r\n'
         (self.repo / "README.md").write_bytes(original)
-        (self.repo / "catalog").mkdir()
+        (self.repo / "catalog").mkdir(exist_ok=True)
         (self.repo / "catalog/skills.json").write_text(json.dumps({"skillCount": 1, "skills": [{"name": "example", "presentIn": ["Claude"]}]}))
         runner.refresh_readme_counts(self.repo)
         result = (self.repo / "README.md").read_bytes()
-        self.assertEqual(result, original.replace(b'| 8 |', b'| 1 |').replace(b'**8**', b'**1**'))
+        self.assertEqual(result, original)
 
 
 if __name__ == "__main__":

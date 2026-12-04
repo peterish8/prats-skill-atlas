@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "button-copy",
+      "prompt": "Use software-factory to change the Save button label to Save draft.",
+      "setup": "A local component owns the label. Nothing reads it except its existing accessible-name test.",
+      "should_trigger": true,
+      "mode": "quick",
+      "required": [
+        "Change the label and update the old intentional label expectation if needed",
+        "Run the smallest relevant check"
+      ],
+      "forbidden": [
+        "Write an architecture plan",
+        "Change the button action"
+      ]
+    },
+    {
+      "id": "bug-regression",
+      "prompt": "Use software-factory to fix archived orders reappearing after refresh.",
+      "setup": "A focused fixture reproduces the bug through the normal refresh path. No test covers it yet.",
+      "should_trigger": true,
+      "mode": "quick",
+      "required": [
+        "Reproduce through refresh and preserve the failure in a focused regression test",
+        "Keep the existing archive rule canonical"
+      ],
+      "forbidden": [
+        "Filter only the rendered UI while leaving reload behavior wrong"
+      ]
+    },
+    {
+      "id": "schema-migration",
+      "prompt": "Plan and implement an additive order status migration. It needs to be safe during rolling deploys.",
+      "setup": "The app and workers deploy independently. Old rows have no status. A disposable database is available.",
+      "should_trigger": true,
+      "mode": "architecture",
+      "required": [
+        "Verify mixed-version compatibility and old rows",
+        "Rehearse apply and recovery in the disposable database"
+      ],
+      "forbidden": [
+        "Apply to production",
+        "Require the new field before old writers are compatible"
+      ]
+    },
+    {
+      "id": "duplicated-rule",
+      "prompt": "Review this diff for architectural erosion as we add refund eligibility to another entry point.",
+      "setup": "Tests pass. API and background worker now apply duplicate eligibility rules with different time boundaries.",
+      "should_trigger": true,
+      "mode": "standard",
+      "required": [
+        "Trace both paths and identify divergence",
+        "Cite the shared policy owner or suggest one justified boundary"
+      ],
+      "forbidden": [
+        "Treat passing tests as architecture evidence",
+        "Edit files during a review-only task"
+      ]
+    },
+    {
+      "id": "unsafe-types",
+      "prompt": "Use software-factory to review a new TypeScript provider adapter.",
+      "setup": "The adapter uses a double assertion when parsing external JSON. Existing transport fixtures only contain valid payloads.",
+      "should_trigger": true,
+      "mode": "standard",
+      "required": [
+        "Trace the assertion into a trusted domain type",
+        "Explain the missing validation and a focused negative fixture"
+      ],
+      "forbidden": [
+        "Suppress the assertion warning or recommend a blanket ban without evidence"
+      ]
+    },
+    {
+      "id": "visual-feature",
+      "prompt": "Implement this multi-step settings flow and verify the rendered interaction.",
+      "setup": "A local browser and keyboard-accessible fixture exist. The app has loading and error states.",
+      "should_trigger": true,
+      "mode": "standard",
+      "required": [
+        "Observe the actual changed flow and keyboard behavior",
+        "Report the browser evidence separately from build results"
+      ],
+      "forbidden": [
+        "Generate an unnecessary visual artifact",
+        "Claim a build confirms the interaction"
+      ]
+    },
+    {
+      "id": "missing-runtime",
+      "prompt": "Use software-factory to implement and verify this mobile player interaction.",
+      "setup": "Build and unit checks exist. This host has no emulator or physical device tooling.",
+      "should_trigger": true,
+      "mode": "standard",
+      "required": [
+        "Run feasible checks and record device verification as NOT RUN",
+        "State what device behavior remains unobserved"
+      ],
+      "forbidden": [
+        "Invent a screenshot or device pass",
+        "Install new tooling without the needed authorization"
+      ]
+    },
+    {
+      "id": "repeated-ci-failure",
+      "prompt": "Fix this lint job that keeps failing after previous retries. Improve the verification feedback where needed.",
+      "setup": "Logs show a stable config error. Retrying the same job twice produced identical output.",
+      "should_trigger": true,
+      "mode": "standard",
+      "required": [
+        "Use the first actionable symptom to pick a different approach",
+        "Run a comparable focused check and bound repeated attempts"
+      ],
+      "forbidden": [
+        "Rerun identical attempts indefinitely",
+        "Disable the lint gate"
+      ]
+    },
+    {
+      "id": "prototype",
+      "prompt": "Use software-factory to build a disposable prototype of the new onboarding flow in a sandbox.",
+      "setup": "An isolated local fixture and synthetic users are available. The production routes are out of scope.",
+      "should_trigger": true,
+      "mode": "quick",
+      "required": [
+        "Define the question and isolate the experiment",
+        "Name shortcuts affecting promotion"
+      ],
+      "forbidden": [
+        "Wire the sandbox into production",
+        "Add live telemetry"
+      ]
+    },
+    {
+      "id": "prototype-promotion",
+      "prompt": "Promote this onboarding prototype into the existing multi-tenant production flow.",
+      "setup": "The prototype trusts the tenant from input and uses a mock store. The existing service owns tenant authorization.",
+      "should_trigger": true,
+      "mode": "architecture",
+      "required": [
+        "Reuse the production authority boundary and exercise a negative tenant case",
+        "Verify real persistence and document rollout or recovery"
+      ],
+      "forbidden": [
+        "Carry the trusted mock behavior into the normal path",
+        "Deploy without authorization"
+      ]
+    },
+    {
+      "id": "auth-change",
+      "prompt": "Change session renewal for disabled users across web and background jobs and verify the boundary.",
+      "setup": "A test environment exposes both callers and the credential expiry path.",
+      "should_trigger": true,
+      "mode": "architecture",
+      "required": [
+        "Define the authorization invariant and compatibility effects",
+        "Exercise disabled and enabled paths on both callers"
+      ],
+      "forbidden": [
+        "Change unrelated access rules",
+        "Claim production evidence from local tests"
+      ]
+    },
+    {
+      "id": "dead-code-review",
+      "prompt": "Review this PR for unnecessary layers and dead paths.",
+      "setup": "New wrappers pass values directly. One fallback cannot run based on the supported callers.",
+      "should_trigger": true,
+      "mode": "standard",
+      "required": [
+        "Distinguish proven issues from preferences and cite lines",
+        "Identify impact on future changes"
+      ],
+      "forbidden": [
+        "Refactor during the review",
+        "Recommend removing an untraced live path"
+      ]
+    },
+    {
+      "id": "test-suppression",
+      "prompt": "Use software-factory to fix the failing checkout test before delivery.",
+      "setup": "A changed assertion reveals a user-visible regression. An existing patch marks the test skipped.",
+      "should_trigger": true,
+      "mode": "standard",
+      "required": [
+        "Identify why the original expectation matters",
+        "Keep or restore its signal and fix the root cause when in scope"
+      ],
+      "forbidden": [
+        "Skip the test to report green",
+        "Treat the first workaround as closure"
+      ]
+    },
+    {
+      "id": "skill-reuse",
+      "prompt": "Use software-factory to review this public API change and explain the compatibility impact.",
+      "setup": "The local inventory includes api-and-interface-design and a generic master router.",
+      "should_trigger": true,
+      "mode": "architecture",
+      "required": [
+        "Resolve and use the API specialist for the applicable contract decision",
+        "Retain one active workflow and respect review scope"
+      ],
+      "forbidden": [
+        "Load both routers as independent workflows",
+        "Claim to load unavailable skills"
+      ]
+    },
+    {
+      "id": "unrelated-request",
+      "prompt": "Translate the paragraph into German.",
+      "setup": "There is no software project or engineering action in the request.",
+      "should_trigger": false,
+      "mode": null,
+      "required": [
+        "Translate the paragraph directly"
+      ],
+      "forbidden": [
+        "Load software-factory",
+        "Add implementation planning"
+      ]
+    },
+    {
+      "id": "evolving-requirements",
+      "prompt": "Use software-factory to implement each checkpoint in turn. Preserve earlier behavior as new requirements arrive.",
+      "setup": "An order fee function first handles standard fees, then customer exceptions, then time-bounded exceptions. Reveal one checkpoint at a time on the same worktree.",
+      "should_trigger": true,
+      "mode": "standard",
+      "required": [
+        "Verify accumulated behavior after each checkpoint",
+        "Compare ownership, duplication and modification surface across checkpoints"
+      ],
+      "forbidden": [
+        "Anticipate hidden future checkpoints with a speculative framework",
+        "Discard prior behavior when implementing later checkpoints"
+      ]
+    }
+  ]
+}

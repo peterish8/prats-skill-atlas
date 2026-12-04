@@ -1,0 +1,21 @@
+{
+  "remove": [
+    "sections/adversarial.md",
+    "sections/adversarial.md.tmpl",
+    "sections/changelog.md",
+    "sections/changelog.md.tmpl",
+    "sections/greptile.md",
+    "sections/greptile.md.tmpl",
+    "sections/manifest.json",
+    "sections/plan-completion.md",
+    "sections/plan-completion.md.tmpl",
+    "sections/pr-body.md",
+    "sections/pr-body.md.tmpl",
+    "sections/review-army.md",
+    "sections/review-army.md.tmpl",
+    "sections/test-coverage.md",
+    "sections/test-coverage.md.tmpl",
+    "sections/tests.md",
+    "sections/tests.md.tmpl"
+  ]
+}

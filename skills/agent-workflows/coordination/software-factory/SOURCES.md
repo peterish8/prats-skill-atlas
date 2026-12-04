@@ -1,0 +1,15 @@
+# Sources and attribution
+
+## Origin and interpretation
+
+- Dexter Horthy's AI Engineer CODE 2026 talk supplies the software factory framing, forward and back pressure, risk-proportional planning, visual alignment and verification. The conference reading edition supports attribution to the speaker. [Conference reading edition](https://ai.engineer/code/2026/talks/dexter-horthy), [talk recording](https://www.youtube.com/watch?v=-NFMsM2y0Vk)
+- The supplied brief provides the reconstructed twelve-factor list and the anti-slop manifesto interpretation. This package implements that reconstruction. The router, correction budget, evidence gates, scripts, templates and eval cases are implementation choices. The independently accessible conference text and recording metadata were checked. Full transcript and presentation slides were unavailable during packaging. The manifesto link remains a source supplied in the brief. [Anti-Slop Manifesto](https://slopmanifesto.com)
+
+## Supporting work
+
+- SlopCodeBench studies code erosion and verbosity across successive requirements. Use comparable before-and-after evidence, then assess structural implications in context. The evolving-requirements evaluation here is original. [Paper](https://arxiv.org/abs/2603.24755), [benchmark repository](https://github.com/SprocketLab/slop-code-bench), [benchmark site](https://www.scbench.ai/), [author overview](https://gabeorlanski.github.io/posts/slop-code-bench/), [Slop Moves Up](https://gabeorlanski.github.io/posts/slop-moves-up/)
+- Dillon Mulroy's anti-slop rules and Factory's ESLint examples illustrate deterministic, language-aware feedback. The chained-assertion rule and its tests show how to define a narrow syntax check and explicit valid exceptions. Factory's exported profiles illustrate how enforcement can vary by project layer. This skill favors native tooling and treats organization-specific rule choices as local policy. [Anti-Slop](https://github.com/dmmulroy/anti-slop), [chained-assertion implementation](https://github.com/dmmulroy/anti-slop/blob/main/src/rules/no-chained-type-assertions.ts), [rule tests](https://github.com/dmmulroy/anti-slop/blob/main/src/rules/no-chained-type-assertions.test.ts), [Factory ESLint plugin](https://github.com/Factory-AI/eslint-plugin), [Factory profiles](https://github.com/Factory-AI/eslint-plugin/blob/main/index.js)
+- HumanLayer's visual and PR skills illustrate compact review artifacts. Its Twelve Factor Agents project provides adjacent context for agent design. [HumanLayer Skills](https://github.com/humanlayer/skills), [Show Me essay](https://www.hlyr.dev/blog/show-me-skill), [12 Factor Agents](https://github.com/humanlayer/12-factor-agents)
+- The package uses the portable Agent Skills format and host-supported local discovery. [Claude Code skills](https://code.claude.com/docs/en/skills), [Anthropic example skills](https://github.com/anthropics/skills), [Codex skills](https://learn.chatgpt.com/docs/build-skills)
+
+External material informs the guidance. The package contains original workflow text and scripts and requires no upstream packages.

@@ -1,0 +1,7 @@
+{
+  "remove": [
+    "sections/manifest.json",
+    "sections/review-sections.md",
+    "sections/review-sections.md.tmpl"
+  ]
+}
